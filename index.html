@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Govmoney Win - Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Government_money_win</h1>
+    <p>Earn Rewards by Playing and Referring</p>
+  </header>
+
+  <div class="container">
+    <div class="wallet">
+      <strong>Wallet Balance:</strong> GHS <span id="wallet">100.00</span>
+    </div>
+
+    <div class="game-box">
+      <h3>Click Game (Win GHS 60.00)</h3>
+      <button onclick="playGame()">Play</button>
+      <p id="game-result"></p>
+    </div>
+
+    <div class="referral">
+      <p><strong>Your Referral Link:</strong></p>
+      <input type="text" id="refLink" readonly>
+      <button onclick="claimReferralBonus()">Claim GHS 2.00 Referral Bonus</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
